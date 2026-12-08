@@ -5,7 +5,7 @@ Next.js 14 (App Router) + Tailwind CSS + Context API + REST API routes + Gemini 
 ## Run locally
 1. `npm install`
 2. Copy `.env.example` to `.env.local` and set `GEMINI_API_KEY` (free key: https://aistudio.google.com/apikey)
-3. `npm run dev` then open http://localhost:3000
+3. `npm run dev` then open [http://localhost:3000](http://localhost:3000)
 
 ## AI features
 - **Fill from field notes**: turns pasted WhatsApp/log text into structured records.
